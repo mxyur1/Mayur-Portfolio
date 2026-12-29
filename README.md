@@ -22,7 +22,7 @@ styles.css               all styling
 script.js                waveform visual + scroll interactions
 favicon.svg               site icon
 img/                      project screenshots
-Mayur_Jondhale_CV.pdf     downloadable CV
+CV_Mayur_Jondhale.pdf     downloadable CV
 ```
 
 ## Contact
