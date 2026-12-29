@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<</Type/Catalog/Pages 2 0 R/Lang(en-GB)>>
+endobj
+2 0 obj
+<</Type/Pages/Kids[3 0 R]/Count 1>>
+endobj
+3 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</R 5 0 R/B 6 0 R>>>>/Contents 4 0 R/Annots[<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[185 765 304 775]/A<</S/URI/URI(mailto:mayurjondhale0111@gmail.com)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[316 765 474 775]/A<</S/URI/URI(https://www.linkedin.com/in/mayur-jondhale-aa0b8220a)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[486 765 556 775]/A<</S/URI/URI(https://github.com/mxyur1)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[68 425 340 435]/A<</S/URI/URI(https://github.com/mxyur1/Deepfake-Detection-using-AI-for-Audio-and-Video)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[73 372 222 382]/A<</S/URI/URI(https://mxyur1.github.io/Ecommerce-Clothing)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[68 318 247 328]/A<</S/URI/URI(https://github.com/mxyur1/Student-Result-Monitoring)>>>>]>>
+endobj
+4 0 obj
+<</Length 5755>>
+stream
+0.6 w
+BT /B 17 Tf 217.4 797.9 Td (MAYUR JONDHALE) Tj ET
+BT /R 11.5 Tf 206.5 780.9 Td (Graduate AI and Software Engineer) Tj ET
+BT /R 8.3 Tf 39.4 766.9 Td (Birmingham, UK  |  +44 7721840486  |  mayurjondhale0111@gmail.com  |  linkedin.com/in/mayur-jondhale-aa0b8220a  |  github.com/mxyur1) Tj ET
+BT /B 10.5 Tf 36 746.9 Td (PROFESSIONAL SUMMARY) Tj ET
+36 742.9 m 559.3 742.9 l S
+BT /R 9.4 Tf 36 729.9 Td (I finished an MSc in Artificial Intelligence at Aston University with Merit in January 2026, after a BSc in Computer Science in) Tj ET
+BT /R 9.4 Tf 36 717.7 Td (India. Java is the language I know best, and I use Python for AI work. For my dissertation I built a deepfake detector in) Tj ET
+BT /R 9.4 Tf 36 705.5 Td (PyTorch, from preparing the data to testing the model. When a later check showed one of my scores rested on wrongly) Tj ET
+BT /R 9.4 Tf 36 693.3 Td (labelled data, I withdrew it and kept the number I can defend. I have also built a database-backed web application in a team) Tj ET
+BT /R 9.4 Tf 36 681.1 Td (of three and mentored new MSc students. I am looking for a first role in software, data or AI. I hold a Graduate visa until) Tj ET
+BT /R 9.4 Tf 36 668.9 Td (February 2028, so I need no sponsorship until then, and I can start straight away.) Tj ET
+BT /B 10.5 Tf 36 643.7 Td (KEY SKILLS) Tj ET
+36 639.7 m 559.3 639.7 l S
+BT /B 9.4 Tf 36 626.7 Td (Programming:) Tj ET
+BT /R 9.4 Tf 102.9 626.7 Td (Java \(core Java, OOP, collections\), Python, SQL and MySQL, JavaScript, HTML, CSS, PHP, C, C++) Tj ET
+BT /B 9.4 Tf 36 612.7 Td (AI and data:) Tj ET
+BT /R 9.4 Tf 92.4 612.7 Td (PyTorch, pandas, NumPy, CNNs and transfer learning \(ResNet\), natural language processing, multi-agent) Tj ET
+BT /R 9.4 Tf 36 600.7 Td (systems, model evaluation \(ROC-AUC\)) Tj ET
+BT /B 9.4 Tf 36 586.7 Td (Tools:) Tj ET
+BT /R 9.4 Tf 66.8 586.7 Td (Git, GitHub, Linux. I use ChatGPT, Claude and GitHub Copilot daily and check what they produce) Tj ET
+BT /B 9.4 Tf 36 572.7 Td (Learning now:) Tj ET
+BT /R 9.4 Tf 102.9 572.7 Td (FastAPI, Docker, LangGraph and Spring Boot) Tj ET
+BT /B 9.4 Tf 36 558.7 Td (Languages:) Tj ET
+BT /R 9.4 Tf 91.4 558.7 Td (English, Hindi and Marathi, all fluent) Tj ET
+BT /B 10.5 Tf 36 533.7 Td (PROJECTS) Tj ET
+36 529.7 m 559.3 529.7 l S
+BT /B 9.6 Tf 36 514.7 Td (Deepfake Detection System, MSc dissertation) Tj ET
+BT /R 9.4 Tf 469.9 514.7 Td (Jun 2025 \226 Sep 2025) Tj ET
+BT /R 9.4 Tf 54 501.7 Td (Built a video and audio detector in Python and PyTorch, from data preparation and training to evaluation and inference,) Tj ET
+BT /R 9.4 Tf 54 489.7 Td (using a pretrained ResNet-18 for video and a small CNN for audio) Tj ET
+BT /R 9.4 Tf 54 476.7 Td (Reached 0.71 ROC-AUC on DFDC, the only test set with both real and fake video, with all clips made from one source) Tj ET
+BT /R 9.4 Tf 54 464.7 Td (video kept in the same split) Tj ET
+BT /R 9.4 Tf 54 451.7 Td (Withdrew the audio and combined scores after a check showed the "fake" audio in a second dataset was genuine) Tj ET
+BT /R 9.4 Tf 54 439.7 Td (speech) Tj ET
+BT /R 8.8 Tf 36 426.7 Td (GitHub: github.com/mxyur1/Deepfake-Detection-using-AI-for-Audio-and-Video) Tj ET
+BT /B 9.6 Tf 36 411.7 Td (E-commerce Front End, client project) Tj ET
+BT /R 9.4 Tf 470.4 411.7 Td (Jan 2024 \226 Mar 2024) Tj ET
+BT /R 9.4 Tf 54 398.7 Td (Took requirements from a non-technical client, adapted a Bootstrap template into a clothing shop front end \(HTML, CSS,) Tj ET
+BT /R 9.4 Tf 54 386.7 Td (JavaScript\) and changed it from their feedback) Tj ET
+BT /R 8.8 Tf 36 373.7 Td (Live site: mxyur1.github.io/Ecommerce-Clothing) Tj ET
+BT /B 9.6 Tf 36 358.7 Td (Automated Student Result Monitoring System, team of three) Tj ET
+BT /R 9.4 Tf 475.1 358.7 Td (Apr 2023 \226 Jul 2023) Tj ET
+BT /R 9.4 Tf 54 345.7 Td (Built a web application \(PHP, MySQL, HTML, JavaScript\) that calculates, tracks and reports student results) Tj ET
+BT /R 9.4 Tf 54 332.7 Td (Wrote the validation logic and test cases that catch data-entry errors before they reach a result) Tj ET
+BT /R 8.8 Tf 36 319.7 Td (GitHub: github.com/mxyur1/Student-Result-Monitoring) Tj ET
+BT /B 10.5 Tf 36 295.7 Td (EXPERIENCE) Tj ET
+36 291.7 m 559.3 291.7 l S
+BT /B 9.6 Tf 36 276.7 Td (Postgraduate Mentor, Aston University) Tj ET
+BT /R 9.4 Tf 469.9 276.7 Td (Jun 2025 \226 Aug 2025) Tj ET
+BT /R 9.4 Tf 54 263.7 Td (First point of contact for new MSc AI students, explaining difficult topics one-to-one and in groups) Tj ET
+BT /R 9.4 Tf 54 250.7 Td (Helped students get unstuck on practical and academic problems, often with several queries open at once) Tj ET
+BT /B 10.5 Tf 36 226.7 Td (EDUCATION) Tj ET
+36 222.7 m 559.3 222.7 l S
+BT /B 9.6 Tf 36 207.7 Td (Aston University, UK, MSc Artificial Intelligence \(Merit\)) Tj ET
+BT /R 9.4 Tf 467.3 207.7 Td (Sept 2024 \226 Jan 2026) Tj ET
+BT /R 9.4 Tf 36 194.7 Td (Machine Learning, Deep Learning, Natural Language Processing, Multi-Agent Systems, Computational Intelligence,) Tj ET
+BT /R 9.4 Tf 36 182.5 Td (Mathematics for AI, Data Mining, Research Methods) Tj ET
+BT /B 9.6 Tf 36 166.3 Td (MIT Arts, Commerce & Science College, India, BSc Computer Science) Tj ET
+BT /R 9.4 Tf 471.5 166.3 Td (Jun 2020 \226 Jun 2023) Tj ET
+BT /R 9.4 Tf 36 153.3 Td (CGPA: 8.4 / 10) Tj ET
+BT /B 10.5 Tf 36 128.1 Td (CERTIFICATIONS) Tj ET
+36 124.1 m 559.3 124.1 l S
+BT /R 9.4 Tf 36 111.1 Td (NVIDIA, Getting Started with Deep Learning \(Jul 2025\) | Teknowell EduTech, Full Stack Java Developer \(2023\)) Tj ET
+BT /R 9.4 Tf 44 501.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 476.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 451.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 398.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 345.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 332.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 263.7 Td (\225) Tj ET
+BT /R 9.4 Tf 44 250.7 Td (\225) Tj ET
+endstream
+endobj
+5 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
+endobj
+6 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>
+endobj
+7 0 obj
+<</Title(Mayur Jondhale, CV)/Author(Mayur Jondhale)>>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000066 00000 n 
+0000000117 00000 n 
+0000001018 00000 n 
+0000006822 00000 n 
+0000006910 00000 n 
+0000007003 00000 n 
+trailer
+<</Size 8/Root 1 0 R/Info 7 0 R>>
+startxref
+7072
+%%EOF
