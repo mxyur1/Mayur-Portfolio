@@ -70,6 +70,7 @@
   .nav-links a{ text-decoration:none; font-size:0.92rem; font-weight:500; color:var(--ink-soft); margin-left:28px; }
   .nav-links a:first-child{ margin-left:0; }
   .nav-links a:hover{ color:var(--ink); }
+  .nav-links a.nav-cta, .nav-links a.nav-cta:hover{ color:var(--teal-ink); }
   .btn{
     display:inline-flex; align-items:center; gap:8px;
     font-family:var(--font-body); font-weight:600; font-size:0.9rem;
@@ -289,3 +290,6 @@
   .reveal{ opacity:1; transform:none; }
   body.js-anim .reveal{ opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease; }
   body.js-anim .reveal.in{ opacity:1; transform:translateY(0); }
+
+  /* phones: stop the project diagram and code box pushing the page sideways */
+  @media(max-width:480px){ .pipe-node{ white-space:normal; } .editor-body{ overflow-x:auto; } }
