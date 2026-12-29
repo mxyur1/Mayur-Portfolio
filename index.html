@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mayur Jondhale — AI/ML Engineer</title>
-<meta name="description" content="Mayur Jondhale — AI/ML Engineer. MSc Artificial Intelligence, Aston University. Multimodal deepfake detection, computer vision, full-stack development.">
+<meta name="description" content="Mayur Jondhale — AI/ML Engineer. MSc Artificial Intelligence, Aston University. Deepfake detection, computer vision, full-stack development.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +45,7 @@
       <span class="eyebrow">AI / ML Engineer</span>
       <h1>Mayur Jondhale</h1>
       <div class="role-line">MSc Artificial Intelligence (Merit) — Aston University</div>
-      <p class="hero-pitch">I build multimodal AI systems that catch what single-signal detectors miss — most recently, a deepfake detection pipeline that fuses video and audio evidence instead of trusting either one alone.</p>
+      <p class="hero-pitch">I build AI systems and check whether their results hold up. For my MSc dissertation I built a deepfake detector for video and audio, then withdrew my own headline score when a check showed the data behind it was wrongly labelled.</p>
       <div class="meta-line">United Kingdom · Open to relocation &amp; hybrid roles · Graduate visa (valid until Feb 2028) — full right to work in the UK</div>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -64,12 +64,12 @@
           <div class="code-line"><span class="syn-kw">class</span> <span class="syn-cls">MayurJondhale</span><span class="syn-punc">:</span></div>
           <div class="code-line">&nbsp;&nbsp;<span class="syn-prop">role</span>      <span class="syn-punc">=</span> <span class="syn-str">"AI/ML Engineer"</span></div>
           <div class="code-line">&nbsp;&nbsp;<span class="syn-prop">education</span> <span class="syn-punc">=</span> <span class="syn-str">"MSc AI (Merit), Aston University"</span></div>
-          <div class="code-line">&nbsp;&nbsp;<span class="syn-prop">focus</span>     <span class="syn-punc">=</span> <span class="syn-str">"multimodal deepfake detection"</span></div>
+          <div class="code-line">&nbsp;&nbsp;<span class="syn-prop">focus</span>     <span class="syn-punc">=</span> <span class="syn-str">"reliable machine learning"</span></div>
           <div class="code-line">&nbsp;&nbsp;<span class="syn-prop">location</span>  <span class="syn-punc">=</span> <span class="syn-str">"United Kingdom"</span></div>
           <div class="code-line">&nbsp;&nbsp;<span class="syn-prop">status</span>    <span class="syn-punc">=</span> <span class="syn-str">"open_to_work"</span>  </div>
           <div class="code-line">&nbsp;</div>
           <div class="code-line">&nbsp;&nbsp;<span class="syn-kw">def</span> <span class="syn-cls">philosophy</span><span class="syn-punc">(self):</span></div>
-          <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="syn-kw">return</span> <span class="syn-str">"fuse signals — don't trust one alone"</span></div>
+          <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="syn-kw">return</span> <span class="syn-str">"check the data before the score"</span></div>
         </div>
       </div>
     </div>
@@ -83,12 +83,12 @@
 <section id="results" class="alt">
   <div class="wrap">
     <div class="readout reveal">
-      <div class="cmd">python evaluate.py --fusion=late --splits=subject-disjoint</div>
-      <div class="readout-row"><span class="k">audio_branch (CNN)</span><span class="v good">AUC 0.981</span></div>
-      <div class="readout-row"><span class="k">video_branch (ResNet-18)</span><span class="v good">AUC 0.880</span></div>
-      <div class="readout-row"><span class="k">multimodal fusion (audio + video)</span><span class="v good">AUC 0.933</span></div>
-      <div class="readout-row"><span class="k">video_branch @ DFDC (unseen, in-the-wild)</span><span class="v warn">AUC 0.781 — domain shift</span></div>
-      <div class="readout-note">Evaluated across three datasets (VidTIMIT, DeepfakeTIMIT, DFDC) with subject-disjoint train/test splits — the model is never tested on an identity it trained on.</div>
+      <div class="cmd">python evaluate.py --dataset=dfdc --branch=video</div>
+      <div class="readout-row"><span class="k">video branch on DFDC (27 real, 83 fake clips)</span><span class="v good">ROC-AUC 0.707</span></div>
+      <div class="readout-row"><span class="k">balanced accuracy</span><span class="v">0.643</span></div>
+      <div class="readout-row"><span class="k">audio branch</span><span class="v warn">withdrawn</span></div>
+      <div class="readout-row"><span class="k">combined audio + video</span><span class="v warn">withdrawn</span></div>
+      <div class="readout-note">DFDC is the only test set here with both real and fake clips. The "fake" audio in DeepfakeTIMIT turned out to be genuine speech, so the higher scores built on it are withdrawn. The full story is in the GitHub README.</div>
     </div>
   </div>
 </section>
@@ -127,11 +127,11 @@
     <div class="project featured reveal">
       <span class="filepath">~/dissertation/deepfake-detection</span>
       <span class="eyebrow">MSc Dissertation · Aston University · Supervised by Prof. Nitin Naik</span>
-      <h3>Multimodal Deepfake Detection for Audio &amp; Video</h3>
-      <p class="desc">Most deepfake detectors judge a clip on video alone, or audio alone — which means a fake with convincing visuals but flawed audio (or vice versa) can slip through. This project builds a pipeline that weighs both signals together, then tests whether that actually helps once the clips get harder to classify.</p>
+      <h3>Deepfake Detection for Audio &amp; Video</h3>
+      <p class="desc">Most deepfake detectors judge a clip on video alone, or audio alone — which means a fake with convincing visuals but flawed audio (or vice versa) can slip through. This project trains a model for each and tests them on three public datasets. The honest result is 0.71 ROC-AUC on DFDC video, and the most useful part was finding out why my first, higher score was wrong.</p>
 
       <div class="pipeline">
-        <div class="pipe-node">video frames → face crop → ResNet-18</div>
+        <div class="pipe-node">video frames → centre crop → ResNet-18</div>
         <span class="pipe-arrow">＋</span>
         <div class="pipe-node">audio → log-mel spectrogram → custom CNN</div>
         <span class="pipe-arrow">→</span>
@@ -140,9 +140,8 @@
         <div class="pipe-node" style="border-color:var(--ink);">real / fake</div>
       </div>
 
-      <p class="desc">Trained with a two-stage transfer-learning schedule — the ResNet-18 backbone frozen while the new head stabilises, then fully unfrozen for fine-tuning at a lower learning rate — with class-weighted loss to handle imbalanced real/fake samples. Every experiment ran on CPU only. The single most important design choice was <strong style="color:var(--ink);">subject-disjoint splitting</strong>: identities in the test set never appear in training, so the model has to learn genuine deepfake artefacts rather than memorising faces.</p>
+      <p class="desc">Trained with a two-stage transfer-learning schedule — the ResNet-18 backbone frozen while the new head stabilises, then fully unfrozen for fine-tuning at a lower learning rate — with class-weighted loss to handle imbalanced real/fake samples. Every experiment ran on CPU only. DFDC clips are <strong style="color:var(--ink);">grouped by source video</strong>, so fakes made from one original never sit in both training and test.</p>
 
-      <img class="project-img" src="img/chart-auc-results.jpg" alt="Bar chart of ROC-AUC results: audio branch 0.981, video branch 0.880, multimodal fusion 0.933, video branch on DFDC 0.781">
 
       <div class="tags">
         <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">ResNet-18</span>
@@ -171,7 +170,7 @@
       <span class="filepath">~/freelance/ecommerce-storefront</span>
       <span class="eyebrow">Freelance · Client Work</span>
       <h3>Custom Clothing Storefront</h3>
-      <p class="desc">A responsive e-commerce storefront delivered end-to-end for a client — product browsing, filtering, and cart flow — with cross-browser and cross-device testing built into the delivery process.</p>
+      <p class="desc">A responsive e-commerce storefront adapted from a Bootstrap template for a client — product browsing, filtering, and cart flow — with cross-browser and cross-device testing built into the delivery process.</p>
       <div class="tags">
         <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
       </div>
@@ -195,7 +194,7 @@
         </ul>
       </div>
       <div class="xp-item">
-        <div class="xp-top"><h3>Freelance Web Developer — Self-Employed</h3><span class="xp-date">Nov 2024 – Dec 2024</span></div>
+        <div class="xp-top"><h3>Freelance Web Developer — Self-Employed</h3><span class="xp-date">Jan 2024 – Mar 2024</span></div>
         <ul>
           <li>Designed and built the responsive front end for an e-commerce clothing website for a client, using HTML, CSS, JavaScript, and Bootstrap</li>
           <li>Built the product browsing and checkout page layouts with an interactive UI, ensuring a responsive experience across browsers and devices</li>
@@ -216,7 +215,7 @@
       <div class="skill-group">
         <h3>AI / Machine Learning</h3>
         <div class="chip-row">
-          <span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">Scikit-learn</span>
+          <span class="chip">PyTorch</span><span class="chip">Scikit-learn</span>
           <span class="chip">Computer Vision</span><span class="chip">Deep Learning</span><span class="chip">Model Evaluation</span>
         </div>
       </div>
@@ -231,7 +230,7 @@
         <h3>Web &amp; Backend</h3>
         <div class="chip-row">
           <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span>
-          <span class="chip">PHP</span><span class="chip">REST APIs</span>
+          <span class="chip">PHP</span>
         </div>
       </div>
       <div class="skill-group">
@@ -256,7 +255,7 @@
         <div class="edu-top"><h3>MSc Artificial Intelligence (Merit) — Aston University</h3><span class="edu-date">Sept 2024 – Jan 2026</span></div>
       </div>
       <div class="edu-item">
-        <div class="edu-top"><h3>BSc Computer Science (CGPA 8.4/10) — MIT Arts, Commerce &amp; Science College, India</h3><span class="edu-date">Sept 2020 – Jun 2023</span></div>
+        <div class="edu-top"><h3>BSc Computer Science (CGPA 8.4/10) — MIT Arts, Commerce &amp; Science College, India</h3><span class="edu-date">Jun 2020 – Jun 2023</span></div>
       </div>
       <div class="edu-item">
         <div class="edu-top"><h3>NVIDIA — Certificate of Competency: Getting Started with Deep Learning</h3><span class="edu-date">Jul 2025</span></div>
@@ -277,7 +276,7 @@
       <div class="contact-grid">
         <a class="btn btn-primary" href="mailto:mayurjondhale0111@gmail.com">Email me</a>
         <a class="btn btn-ghost" href="tel:+447721840486">+44 7721 840486</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mayur-jondhale-0b8220a" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mayur-jondhale-aa0b8220a" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn btn-ghost" href="https://github.com/mxyur1" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
